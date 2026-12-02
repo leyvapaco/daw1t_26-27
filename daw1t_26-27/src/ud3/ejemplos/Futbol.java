@@ -25,12 +25,12 @@ public class Futbol {
 	
 	System.out.printf("--------");
 	
-	//Otra forma de recorrer un array
-	for (String elemento:jugadores) {
-		System.out.printf("B.Jugador: %s%n",elemento);
-	}
-	
 	System.out.println("El pichichi es: "+pichichi(jugadores,goles));
+	
+	//Otra forma de recorrer un array
+	for (String jugador:jugadores) {
+		System.out.printf("B.Jugador: %s%n",jugador);
+	}
 	
   }
 
@@ -42,6 +42,8 @@ public class Futbol {
 		 if (numGoles[i]>numGoles[indicePichichi]) 
 			 indicePichichi=i;
 	  }
+	  
+	  nombres[0]="Courtois"; //¿Modifica o no modifica el array original?
 	  		  
 	  return nombres[indicePichichi];
   }
