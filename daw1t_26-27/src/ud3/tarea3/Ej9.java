@@ -5,16 +5,22 @@ public class Ej9 {
     // Función que devuelve el número de aciertos
     static int contarAciertos(int[] apuesta, int[] ganadora) {
         int aciertos = 0;
+        int i = 0;
 
-        // Recorremos la apuesta
-        for (int i = 0; i < apuesta.length; i++) {
-            // Comparamos con cada número de la combinación ganadora
-            for (int j = 0; j < ganadora.length; j++) {
+        // Recorremos la apuesta con un bucle while
+        while (i < apuesta.length) {
+            int j = 0;
+            boolean encontrado = false;
+
+            // Buscamos el número mientras queden elementos y no lo hayamos encontrado
+            while (j < ganadora.length && !encontrado) {
                 if (apuesta[i] == ganadora[j]) {
                     aciertos++;
-                    break; // Evitamos contar el mismo número varias veces
+                    encontrado = true; // Esta condición detiene el bucle en la siguiente comprobación
                 }
+                j++;
             }
+            i++;
         }
 
         return aciertos;

@@ -1,5 +1,7 @@
 package ud3.tarea3;
 
+//Rellenar un array con números aleatorios y calcular el máximo y el mínimo
+
 public class Ej8b {
 public static void main(String[] args) {
 	int[][] miArray= new int[5][5];
