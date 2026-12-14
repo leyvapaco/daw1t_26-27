@@ -3,11 +3,11 @@ package ud3.tarea3;
 public class Ej9 {
 
     // Función que devuelve el número de aciertos
-    static int contarAciertos(int[] apuesta, int[] ganadora) {
+	    static int contarAciertos(int[] apuesta, int[] ganadora) {
         int aciertos = 0;
         int i = 0;
 
-        // Recorremos la apuesta con un bucle while
+        // Comprobamos para cada apuesta si está en el array ganadora.
         while (i < apuesta.length) {
             int j = 0;
             boolean encontrado = false;
