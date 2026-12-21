@@ -16,8 +16,8 @@ public class ArraysEjemplos {
 		//naturales();
 		//nombres();
 		//colores();
-		// notas();
-		//caracteres();
+		//notas();
+		caracteres();
 		}	
 	
 	static void naturales() {	
@@ -40,6 +40,7 @@ public class ArraysEjemplos {
 		System.out.println(Arrays.toString(naturales));
 	
 		Arrays.sort(naturales); 
+		System.out.println("Después de ordenar: "+naturales);
 		System.out.println("Después de ordenar: "+Arrays.toString(naturales));
 		
 	}

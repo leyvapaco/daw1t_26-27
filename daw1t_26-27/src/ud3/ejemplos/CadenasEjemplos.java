@@ -10,9 +10,9 @@ public static void main(String[] args) {
 	
 	System.out.println(cad1.length());
 	
-	/*
+	
 	for (int i=1;i<=cad1.length();i++)
-		System.out.println("Hola");*/
+		System.out.println("Hola");
 	
 	System.out.println(cad1.indexOf('a'));
 	System.out.println(cad1.lastIndexOf('a'));	
