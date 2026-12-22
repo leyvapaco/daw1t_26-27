@@ -2,7 +2,7 @@ package ud3.tarea5;
 
 import java.util.Random;
 
-public class Ejercicio1 {
+public class Ej1_Caballos {
 
     public static void main(String[] args) {
 

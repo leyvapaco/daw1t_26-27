@@ -8,7 +8,7 @@ class ElGordoException extends Exception {
     }
 }
 
-public class LoteriaSolucion {	
+public class Ej4_Loteria {	
 	
 	// Devuelve un array de tamaño numBolas con todos los números del sorteo
 	public static int[] creaBomboNumeros(int numBolas) {

@@ -2,7 +2,7 @@ package ud3.tarea5;
 import java.util.Scanner;
 import java.util.Random;
 
-public class QEQ {
+public class Ej6_QEQ {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         Random rand = new Random();
